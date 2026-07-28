@@ -87,8 +87,3 @@ npm test                 # 运行 unit + e2e 测试
 - `song`：当前播放曲目、播放列表、进度、音量、歌词等，关键字段持久化到 `sessionStorage`
 - `user`：用户 `id / username / avator`，持久化到 `localStorage`
 - `configure`：后端 `HOST`、登录态、侧边栏显隐等
-
-## 📄 许可证 / 作者
-
-- 作者：Yin-Hongwei `<3374461366@qq.com>`
-- 许可证：未声明（原始模板为 Vue webpack 模板）
